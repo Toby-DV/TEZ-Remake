@@ -1,0 +1,372 @@
+{
+    "stores": {
+        "store0": {
+            "image": "echoRidgeSecurity.jpg",
+            "colour": "PURPLE",
+            "rotation": 0,
+            "tl": [0.2, 0.05],
+            "rooms": {
+                "room0": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [0, 0],
+                        [50, 50]
+                    ],
+                    "centre": [0.0953, 0.0444]
+                },
+
+                "room1": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [50, 50],
+                        [100, 100]
+                    ],
+                    "centre": [0.0625, 0.1528]
+                    
+                },
+
+                "room2": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [100, 100],
+                        [150, 150]
+                    ],
+                    "centre": [0.1641, 0.1931]
+                }
+            }
+        },
+
+        "store1": {
+            "image": "hursJewelers.jpg",
+            "colour": "ORANGE",
+            "rotation": -90,
+            "tl": [0.43, -0.03],
+            "rooms": {
+                "room0": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [131, 145],
+                        [167, 188]
+                    ],
+                    "centre": [0.0602, 0.0625]
+                },
+
+                "room1": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [69, 107],
+                        [107, 152]
+                    ],
+                    "centre": [0.0688, 0.2056]
+                },
+
+                "room2": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [13, 112],
+                        [51, 174]
+                    ],
+                    "centre": [0.0641, 0.3569]
+                }
+            }
+        },
+
+
+        "store2": {
+            "image": "craftsAndColours.jpg",
+            "colour": "GREEN",
+            "rotation": 0,
+            "tl": [0.57, 0.05],
+            "rooms": {
+                "room0": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [0, 0],
+                        [0, 0]
+                    ],
+                    "centre": [0.0969, 0.0514]
+                },
+
+                "room1": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [0, 0],
+                        [0, 0]
+                    ],
+                    "centre": [0.0797, 0.1667]
+                },
+
+                "room2": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [0, 0],
+                        [0, 0]
+                    ],
+                    "centre": [0.1961, 0.1083]
+                }
+            }
+        },
+
+
+        "store3": {
+            "image": "gamelynWorld.jpg",
+            "colour": "PURPLE",
+            "rotation": 90,
+            "tl": [0.24, 0.3],
+            "rooms": {
+                "room0": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [0, 0],
+                        [0, 0]
+                    ],
+                    "centre": [0.0773, 0.3444]
+                },
+
+                "room1": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [0, 0],
+                        [0, 0]
+                    ],
+                    "centre": [0.0508, 0.1958]
+                },
+
+                "room2": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [0, 0],
+                        [0, 0]
+                    ],
+                    "centre": [0.1102, 0.1042]
+                }
+            }
+        },
+
+
+        "store4": {
+            "image": "centralStore.jpg",
+            "colour": "NONE",
+            "rotation": 0,
+            "tl": [0.38, 0.38],
+            "rooms": {
+                "room0": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [10, 31],
+                        [51, 145]
+                    ],
+                    "centre": [0.0195, 0.1264]                    
+                },
+
+                "room1": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [57, 2],
+                        [232, 23]
+                    ],
+                    "centre": [0.1148, 0.0222]
+                },
+
+                "room2": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [94, 52],
+                        [214, 132]
+                    ],
+                    "centre": [0.1148, 0.1278]
+                },
+                
+                "room3": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [81, 159],
+                        [243, 181]
+                    ],
+                    "centre": [0.1156, 0.2306]
+                },
+
+                    "room4": {
+                        "x": 100,
+                        "y": 250,
+                        "collider": [
+                            [251, 31],
+                            [291, 153]
+                            ],
+                            "centre": [0.2062, 0.1306]
+                }
+            }
+        },
+
+
+        "store5": {
+            "image": "echoRidgeFoodCourt.jpg",
+            "colour": "BLUE",
+            "rotation": -90,
+            "tl": [0.61, 0.3],
+            "rooms": {
+                "room0": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [0, 0],
+                        [0, 0]
+                    ],
+                    "centre": [0.0625, 0.0625]
+                },
+
+                "room1": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [0, 0],
+                        [0, 0]
+                    ],
+                    "centre": [0.0773, 0.2]
+                },
+
+                "room2": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [0, 0],
+                        [0, 0]
+                    ],
+                    "centre": [0.0625, 0.3431]
+                }
+            }
+        },
+
+
+        "store6": {
+            "image": "1stPlaceSporting.jpg",
+            "colour": "GREEN",
+            "rotation": 180,
+            "tl": [0.2, 0.7],
+            "rooms": {
+                "room0": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [0, 0],
+                        [0, 0]
+                    ],
+                    "centre": [0.1945, 0.0681]
+                },
+
+                "room1": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [0, 0],
+                        [0, 0]
+                    ],
+                    "centre": [0.1164, 0.1556]
+                },
+
+                "room2": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [0, 0],
+                        [0, 0]
+                    ],
+                    "centre": [0.0336, 0.1347]
+                }
+            }
+        },
+    
+
+        "store7": {
+            "image": "department.jpg",
+            "colour": "BLUE",
+            "rotation": 90,
+            "tl": [0.43, 0.62],
+            "rooms": {
+                "room0": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [0, 0],
+                        [0, 0]
+                    ],
+                    "centre": [0.0477, 0.3014]
+                },
+
+                "room1": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [0, 0],
+                        [0, 0]
+                    ],
+                    "centre": [0.0688, 0.1917]
+                },
+
+                "room2": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [0, 0],
+                        [0, 0]
+                    ],
+                    "centre": [0.1000, 0.0903]
+                }
+            }
+        },
+
+        "store8": {
+            "image": "ampsElectronics.jpg",
+            "colour": "ORANGE",
+            "rotation": 180,
+            "tl": [0.57, 0.7],
+            "rooms": {
+                "room0": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [0, 0],
+                        [0, 0]
+                    ],
+                    "centre": [0.1961, 0.1097]
+                },
+
+                "room1": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [0, 0],
+                        [0, 0]
+                    ],
+                    "centre": [0.1227, 0.1069]
+                },
+
+                "room2": {
+                    "x": 100,
+                    "y": 250,
+                    "collider": [
+                        [0, 0],
+                        [0, 0]
+                    ],
+                    "centre": [0.0484, 0.1292]
+                }
+            }
+        }
+    }
+}
